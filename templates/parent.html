@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block title %}
+    <title>parent html</title>
+    {% endblock %}
+
+    <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}">
+    <link rel="stylesheet" href="{% static 'css/bootstrap-grid.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/bootstrap-grid.rtl.css' %}">
+    <link rel="stylesheet" href="{% static 'css/bootstrap-grid.rtl.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/bootstrap-reboot.css' %}">
+    <link rel="stylesheet" href="{% static 'css/bootstrap-reboot.min.css' %}">
+
+</head>
+<body>
+    
+
+    {% block body %}
+    <h1 class="bg-danger">parent header</h1>
+    {% endblock %}
+
+    <h1 class="bg-success">nav bar</h1>
+
+    <h1 class="bg-warning">body content</h1>
+
+    <h1 class="bg-primary">parent body</h1>
+
+    <h1 style="background-color: palevioletred; font-size:x-large;">this is pink</h1>
+
+</body>
+</html>
